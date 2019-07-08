@@ -123,3 +123,26 @@ Note that only last command get an error. The correct order is: file.cpp nameFil
 # If i have a C file?
 
 Nothing changes for you, use the same commands you saw above. 'Compile' will recognize the format and will act accordingly using 'gcc' instead of 'g++'.
+
+
+# Autodetect main file
+
+If you have a lot of source file, but only one have a declaration of a main function inside, the software will choose it. And this source file must contain the 'include' of the other files.
+
+For example, you have:
+
+![](https://i.imgur.com/cRFTnoP.png)
+
+which source should choose the software? Let's see it.
+
+![](https://i.imgur.com/2YYDO2D.png)
+
+Now we analyze the warning, what does it mean? Simply, of all the compatible sources one only contained the declaration of a main function and that file was chosen.
+
+And if multiple sources contain the 'main' function? We get:
+
+![](https://i.imgur.com/ITbMBAV.png)
+
+To solve we have to choose one source file:
+
+![](https://i.imgur.com/TYuyFrC.png)
