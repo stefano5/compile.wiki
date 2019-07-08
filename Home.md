@@ -2,7 +2,7 @@ This is 'compile' software. This software allows you to build all c and cpp sour
 
 To get more info use '--help' command. 
 
-# In this wiki we see same example.
+# In this wiki we will see same example.
 How you could know, this software has different modes. 
 
 You can in check which mode you are whit this way:
