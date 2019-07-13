@@ -7,7 +7,7 @@ To get more info use '--help' command.
 # In this wiki we will see same example.
 This software has different modes. 
 
-You can in check which mode you are whit this way:
+You can check which mode you are whit this way:
 
 ![](https://i.imgur.com/901ruGP.png)
 
