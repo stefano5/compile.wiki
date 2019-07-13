@@ -1,9 +1,9 @@
-This is 'compile' software. This software allows you to build all c and cpp source file in a simplified way.
+This is 'compile' software. This software allows you to build all C and CPP source file in a simplified way.
 
 To get more info use '--help' command. 
 
 # In this wiki we will see same example.
-How you could know, this software has different modes. 
+This software has different modes. 
 
 You can in check which mode you are whit this way:
 
@@ -16,7 +16,7 @@ Suppose you are in this condition:
 
 ![](https://i.imgur.com/7Q0kC4r.png)
 
-To build this source file, likely, you would you use:
+To build this source file, likely, would you use:
 
     g++ dijkstra.cpp -o dijkstra
 
@@ -28,9 +28,9 @@ Try this way:
 
 ![](https://i.imgur.com/zY8mNN0.png)
 
-No output, all done!! 
+No output then all done!! 
 
-So, compile software searched for a compatible file that contained a main and generated a compile command.
+So, 'compile' software searched for a compatible file that contained a main and generated a compile command.
 
 And if we have problems?
 
@@ -86,7 +86,7 @@ Press return key:
 
 (sorry for the language in this text, it will be translated as soon as possible)
 
-what happened? 'Compile' was able to compile on the third attempt!
+What happened? 'Compile' was able to compile on the third attempt!
 
 You can use the register to view a generated command. 
 
@@ -133,7 +133,7 @@ For example, you have:
 
 ![](https://i.imgur.com/cRFTnoP.png)
 
-which source should choose the software? Let's see it.
+Which source file should choose the software? Let's see it.
 
 ![](https://i.imgur.com/2YYDO2D.png)
 
@@ -146,3 +146,13 @@ And if multiple sources contain the 'main' function? We get:
 To solve we have to choose one source file:
 
 ![](https://i.imgur.com/TYuyFrC.png)
+
+
+
+
+
+
+**PLEASE NOTE**
+If your builded software have any bug is never fault of 'compile'. 
+
+**This software has no effect on the final behavior of your software**
