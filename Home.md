@@ -1,3 +1,5 @@
+**This software has no effect on the final behavior of your software**
+
 This is 'compile' software. This software allows you to build all C and CPP source file in a simplified way.
 
 To get more info use '--help' command. 
@@ -153,6 +155,5 @@ To solve we have to choose one source file:
 
 
 **PLEASE NOTE**
-If your builded software have any bug is never fault of 'compile'. 
 
-**This software has no effect on the final behavior of your software**
+If your software has strange behavior it is definitely caused by a bug in your source, this software NEVER modifies your code.
